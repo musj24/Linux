@@ -4,4 +4,5 @@
   - ifconfig eth[] [ip] netmask [] 
 - ip route, route
 - route add -net 0.0.0.0 gw [ip]
-- 
+- tcpdump
+  - 
